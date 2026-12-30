@@ -1,11 +1,11 @@
 # Nguyen Viet Anh — Certificate Collection
 
-A public, static collection of the eleven unique course certificates supplied in
+A public, static collection of the thirteen unique course certificates supplied in
 `C:\Certificates`. Original PDFs are copied byte-for-byte. Previews are rendered
 from those PDFs; duplicate scans do not become extra credentials.
 
-The site supports issuer filters, title/credential search, date sorting, accessible
-certificate dialogs, original-PDF viewing/downloads, and the seven Coursera
+The site supports issuer filters, title/credential search, relevance and date sorting, accessible
+certificate dialogs, original-PDF viewing/downloads, and the nine Coursera
 verification links embedded in the original documents. The Canva badge is included.
 No account, analytics, or external script is required for visitors.
 
@@ -21,7 +21,7 @@ so the site works under the repository's Pages URL.
 To update the collection, place the original PDFs in `C:\Certificates`, update
 the entries in `build_catalog.py`, run `python build_catalog.py`, inspect the site,
 then commit and push the updated catalog and assets. The script requires Python
-and Poppler's `pdftoppm` for the previews. Alternatively, edit the static files
+and Poppler's `pdftoppm` for previews that do not exist yet. Alternatively, edit the static files
 in `dist/` directly and push them.
 
 `build_catalog.py` prepares source documents and faithful previews. `dist/` is the

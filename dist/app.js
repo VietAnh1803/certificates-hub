@@ -12,7 +12,8 @@ function render() {
   const query = search.value.trim().toLowerCase();
   const visible = certificates.filter(c => (issuer === 'all' || c.issuer === issuer) &&
     `${c.title} ${c.issuer} ${c.credentialId}`.toLowerCase().includes(query));
-  visible.sort((a,b) => sort.value === 'title' ? a.title.localeCompare(b.title) :
+  // "relevant" keeps the catalog's own order.
+  if (sort.value !== 'relevant') visible.sort((a,b) => sort.value === 'title' ? a.title.localeCompare(b.title) :
     sort.value === 'oldest' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
   cards.innerHTML = visible.map(c => `
     <article class="card" id="${c.id}">
